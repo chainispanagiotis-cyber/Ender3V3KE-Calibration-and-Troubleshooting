@@ -1,2 +1,96 @@
-# Ender3V3KE-Calibration-and-Troubleshooting
-Real-world Ender-3 V3 KE troubleshooting, hardware maintenance, Kalico, EddyNG, OrcaSlicer calibration, print failures and quality improvement.
+# Ender-3 V3 KE — Calibration, Troubleshooting & Print Quality
+
+## 🤝 Human & AI Collaboration
+
+This project was developed through a collaboration between a 3D printing enthusiast (loyxten) and ChatGPT as a technical assistant.
+
+Together, we spent many hours troubleshooting, experimenting, analyzing logs, investigating hardware and software issues, making mistakes, and learning from them.
+
+We document our successes, failures, incorrect assumptions, and the lessons learned along the way.
+
+Our goal is to share real-world experience and help other Ender-3 V3 KE owners avoid the same mistakes.
+
+## 🎯 Project Objectives
+
+- Printer stability and reliability
+- First-layer adhesion
+- Mechanical troubleshooting
+- Dimensional accuracy
+- Print quality and strength
+- Repeatable calibration
+- Independent monitoring and data analysis
+
+Our priority is quality, accuracy and reliability rather than maximum printing speed.
+
+## 🖨️ Hardware & Software
+
+| Component | Configuration |
+|---|---|
+| Printer | Creality Ender-3 V3 KE |
+| Nozzle | 0.4 mm |
+| Platform | SimpleAF |
+| Firmware | Kalico |
+| Bed probe | BTT Eddy Duo |
+| Probe software | EddyNG |
+| Display | Nebula Pad / GrumpyScreen |
+| Slicer | OrcaSlicer |
+| Monitoring | Moonraker, Python and SQLite |
+| Monitoring server | HP ProDesk G6 / Debian 13 |
+
+## 📚 Documentation
+
+- [Greek technical history — v0.1](Ender3V3KE-Technical-History-GR-v0.1.md)
+- English technical documentation — Planned
+- Calibration profiles — Planned
+- Monitoring scripts — Planned
+- Print quality tests — In progress
+
+## 🔍 Lessons Learned
+
+- Never assume that a single component causes every failure.
+- Always verify the nozzle diameter in the slicer.
+- Investigate hardware and software separately.
+- Change one parameter at a time whenever possible.
+- Keep backups of working configurations.
+- Firmware-reported positions are not independent physical measurements.
+- Successful prints do not automatically prove mechanical strength.
+
+## 📊 Project Status
+
+- [x] Hardware maintenance
+- [x] OrcaSlicer profile reconstruction
+- [x] Initial Pressure Advance calibration
+- [x] Initial Flow Ratio calibration
+- [x] Baseline print monitoring
+- [ ] Dimensional accuracy testing
+- [ ] Bridge and overhang testing
+- [ ] Mechanical strength testing
+- [ ] Filament comparison
+- [ ] Long-term repeatability
+- [ ] Final configuration documentation
+
+## ⚠️ Important Notice
+
+This is an independent hobbyist project, not an official Creality guide.
+
+All findings are based on experiments conducted on a specific modified printer. Results may differ on other machines.
+
+Always verify compatibility and back up your configuration before making changes.
+
+## 💬 Community
+
+Feedback, suggestions, corrections and shared experiences are welcome.
+
+## ❤️ Project Philosophy
+
+Every failure is an opportunity to learn.
+
+We do not simply want a printer that works.
+We want to understand why it works.
+
+---
+
+Project started through human and AI collaboration.
+Documentation is continuously evolving.
+
+Last updated: December 15, 2026.
