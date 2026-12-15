@@ -47,6 +47,8 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 - [Monitoring documentation and installation guide](Monitoring-README-v0.1.md)
 - [Baseline 01 — Technical analysis](Baseline-01-Report-v0.1.md)
 - [Baseline 01 — Recorded print telemetry](Baseline-01-Body1-20261214.txt)
+- [Firmware configuration and calibration](Firmware-Configuration/README.md)
+- [Credits and acknowledgements](CREDITS.md)
 - Print quality tests — In progress
 
 ## 🔍 Lessons Learned
