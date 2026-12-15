@@ -43,7 +43,8 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 - [English technical history — v0.1](Ender3V3KE-Technical-History-EN-v0.1.md)
 - [OrcaSlicer calibrated profile bundle — v0.1](Ender3V3KE-Kalico-OrcaProfiles-v0.1.orca_printer)
 - [OrcaSlicer profile documentation](OrcaProfiles-README-v0.1.md)
-- Monitoring scripts — Planned
+- [External diagnostic monitoring system — Preview v0.1](Ender3V3KE-Monitoring-v0.1.zip)
+- [Monitoring documentation and installation guide](Monitoring-README-v0.1.md)
 - Print quality tests — In progress
 
 ## 🔍 Lessons Learned
