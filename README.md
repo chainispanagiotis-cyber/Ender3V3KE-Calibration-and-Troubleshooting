@@ -41,7 +41,8 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 
 - [Greek technical history — v0.1](Ender3V3KE-Technical-History-GR-v0.1.md)
 - [English technical history — v0.1](Ender3V3KE-Technical-History-EN-v0.1.md)
-- Calibration profiles — Planned
+- [OrcaSlicer calibrated profile bundle — v0.1](Ender3V3KE-Kalico-OrcaProfiles-v0.1.orca_printer)
+- [OrcaSlicer profile documentation](OrcaProfiles-README-v0.1.md)
 - Monitoring scripts — Planned
 - Print quality tests — In progress
 
