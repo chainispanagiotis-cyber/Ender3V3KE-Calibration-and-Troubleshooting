@@ -40,7 +40,7 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 ## 📚 Documentation
 
 - [Greek technical history — v0.1](Ender3V3KE-Technical-History-GR-v0.1.md)
-- English technical documentation — Planned
+- [English technical history — v0.1](Ender3V3KE-Technical-History-EN-v0.1.md)
 - Calibration profiles — Planned
 - Monitoring scripts — Planned
 - Print quality tests — In progress
