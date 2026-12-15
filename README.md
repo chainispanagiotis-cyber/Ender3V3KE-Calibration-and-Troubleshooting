@@ -45,6 +45,8 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 - [OrcaSlicer profile documentation](OrcaProfiles-README-v0.1.md)
 - [External diagnostic monitoring system — Preview v0.1](Ender3V3KE-Monitoring-v0.1.zip)
 - [Monitoring documentation and installation guide](Monitoring-README-v0.1.md)
+- [Baseline 01 — Technical analysis](Baseline-01-Report-v0.1.md)
+- [Baseline 01 — Recorded print telemetry](Baseline-01-Body1-20261214.txt)
 - Print quality tests — In progress
 
 ## 🔍 Lessons Learned
