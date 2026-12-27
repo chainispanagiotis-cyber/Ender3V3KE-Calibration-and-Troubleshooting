@@ -52,6 +52,19 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 - [Photographic evidence and calibration tests](Photos/README.md)
 - Print quality tests — In progress
 
+## December 27, 2026 — v0.3 Documentation
+
+- [English technical update](Ender3V3KE-Technical-History-EN-v0.3.md)
+- [Greek technical update](Ender3V3KE-Technical-History-GR-v0.3.md)
+- [Release notes v0.3](Release-Notes-v0.3.md)
+
+Updated findings include bed mesh evolution, reported
+adhesion improvements, intermittent EddyNG warnings,
+bridge defects and an OrcaSlicer slicing workaround.
+
+Primary evidence and repeatability tests remain pending.
+Previous firmware and profile snapshots remain unchanged.
+
 ## 🔍 Lessons Learned
 
 - Never assume that a single component causes every failure.
@@ -75,6 +88,9 @@ Our priority is quality, accuracy and reliability rather than maximum printing s
 - [ ] Filament comparison
 - [ ] Long-term repeatability
 - [ ] Final configuration documentation
+- [ ] Investigate intermittent EddyNG tap warnings
+- [ ] Reproduce OrcaSlicer slicing incident
+- [ ] Verify and archive Golden Backup V2
 
 ## ⚠️ Important Notice
 
@@ -100,4 +116,4 @@ We want to understand why it works.
 Project started through human and AI collaboration.
 Documentation is continuously evolving.
 
-Last updated: December 15, 2026.
+Last updated: December 27, 2026.
