@@ -65,6 +65,14 @@ bridge defects and an OrcaSlicer slicing workaround.
 Primary evidence and repeatability tests remain pending.
 Previous firmware and profile snapshots remain unchanged.
 
+## December 29, 2026 — v0.4-beta: Experimental USB Ethernet
+
+- [English Ethernet technical report](Ender3V3KE-Ethernet-EN-v0.4-beta.md)
+- [Greek Ethernet technical report](Ender3V3KE-Ethernet-GR-v0.4-beta.md)
+- [Release notes v0.4-beta](Release-Notes-v0.4-beta.md)
+
+Experimental CDC-NCM USB Ethernet on one modified KE, using K1C-targeted modules with upstream attribution. Validated bidirectional TCP, a completed PETG print and automatic driver loading/DHCP after a guarded reboot. Permanent autoboot is enabled. Cold-power boot, post-autoboot printing, automatic Wi-Fi fallback and long-term reliability remain pending. RX drops remain under investigation. No third-party binaries are included.
+
 ## 🔍 Lessons Learned
 
 - Never assume that a single component causes every failure.
@@ -116,4 +124,4 @@ We want to understand why it works.
 Project started through human and AI collaboration.
 Documentation is continuously evolving.
 
-Last updated: December 27, 2026.
+Last updated: December 29, 2026.
